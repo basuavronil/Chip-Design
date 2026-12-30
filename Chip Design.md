@@ -1,6 +1,5 @@
+<img width="1132" height="1713" alt="image" src="https://github.com/user-attachments/assets/90ed3567-30fb-432e-a422-1306c5fbb1fe" />
 
-
-<img width="1304" height="1241" alt="image" src="https://github.com/user-attachments/assets/1f9c8382-dd8f-4a63-8142-61ab4978b7c6" />
 
    
 # Why each SoC subsystem uses the protocols it does
