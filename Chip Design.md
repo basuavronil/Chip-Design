@@ -1,7 +1,15 @@
 <img width="1132" height="1713" alt="image" src="https://github.com/user-attachments/assets/90ed3567-30fb-432e-a422-1306c5fbb1fe" />
 
+# S and M ports on the bus interconnect
+ 
+- **S = Slave port:** requests come **in** from a master (CPU, GPU, DSP, I/O DMA).
+- **M = Master port:** requests go **out** to a slave (memory controller, SRAM, APB bridge, control registers).
+ 
+The names are from the interconnect's point of view. The number (0, 1, 2...) only tells the ports apart.
+ 
+**Example:** CPU → **S0** (in) → interconnect → **M0** (out) → memory controller
 
-   
+ 
 # Why each SoC subsystem uses the protocols it does
  
 This guide walks through every block in the SoC diagram and explains which protocol sits on each side of it, and why.
