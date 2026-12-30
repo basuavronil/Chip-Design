@@ -1,4 +1,4 @@
-<img width="1132" height="1713" alt="image" src="https://github.com/user-attachments/assets/90ed3567-30fb-432e-a422-1306c5fbb1fe" />
+<img width="1132" height="1713" alt="image" src="https://github.com/user-attachments/assets/d2e68d91-6293-4041-a464-cdbb706aaf25" />
 
 # S and M ports on the bus interconnect
  
