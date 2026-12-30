@@ -1,5 +1,5 @@
 <img width="1132" height="1713" alt="image" src="https://github.com/user-attachments/assets/d2e68d91-6293-4041-a464-cdbb706aaf25" />
-
+   
 # S and M ports on the bus interconnect
  
 - **S = Slave port:** requests come **in** from a master (CPU, GPU, DSP, I/O DMA).
